@@ -1,15 +1,17 @@
     #include <stdio.h>
 
     int main() {
-      int num1, num2;
+        int num1, num2, sum;
 
-      printf("Введите первое целое число: ");
-      scanf("%d", &num1);
+        printf("Введите первое число: ");
+        scanf("%d", &num1);
 
-      printf("Введите второе целое число: ");
-      scanf("%d", &num2);
+        printf("Введите второе число: ");
+        scanf("%d", &num2);
 
-      printf("Вы ввели: %d и %d\n", num1, num2);
-      return 0;
+        sum = num1 + num2;
+
+        printf("Сумма: %d\n", sum);
+
+        return 0;
     }
-    
