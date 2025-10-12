@@ -1,7 +1,15 @@
     #include <stdio.h>
 
     int main() {
-      printf("Привет, мир!\n");
+      int num1, num2;
+
+      printf("Введите первое целое число: ");
+      scanf("%d", &num1);
+
+      printf("Введите второе целое число: ");
+      scanf("%d", &num2);
+
+      printf("Вы ввели: %d и %d\n", num1, num2);
       return 0;
     }
     
