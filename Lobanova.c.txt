@@ -1,7 +1,7 @@
     #include <stdio.h>
 
     int main() {
-        int num1, num2, sum;
+        int num1, num2, vch;
 
         printf("Введите первое число: ");
         scanf("%d", &num1);
@@ -9,9 +9,9 @@
         printf("Введите второе число: ");
         scanf("%d", &num2);
 
-        sum = num1 + num2;
+        vch = num1 - num2;
 
-        printf("Сумма: %d\n", sum);
+        printf("Вычитание: %d\n", vch);
 
         return 0;
     }
